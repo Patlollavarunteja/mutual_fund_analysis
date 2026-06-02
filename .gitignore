@@ -1,1 +1,4 @@
-print("Data Ingestion Started")
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
